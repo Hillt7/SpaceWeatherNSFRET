@@ -66,6 +66,7 @@
   <ItemGroup>
     <Compile Include="Assets\scripts\SolarFlareDisplay.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventHandler.cs" />
+    <Compile Include="Assets\scripts\Startwarp.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeA.cs" />
     <Compile Include="Assets\scripts\DoorSpawnPoint.cs" />
     <Compile Include="Assets\scripts\GameManager.cs" />
@@ -110,6 +111,7 @@
     <Compile Include="Assets\scripts\Quizmanager.cs" />
     <Compile Include="Assets\scripts\SliderToGlobalSpeed.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
+    <Compile Include="Assets\scripts\ResetDoors.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
