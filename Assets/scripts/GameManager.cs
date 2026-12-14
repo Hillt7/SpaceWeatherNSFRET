@@ -113,7 +113,7 @@ public class GameManager : MonoBehaviour
     /// </summary>
     public bool AreFirst4DoorsCompleted()
     {
-        for (int i = 0; i < 4; i++)
+        for (int i = 0; i < completedDoors.Length; i++)
         {
             if (!completedDoors[i]) return false;
         }

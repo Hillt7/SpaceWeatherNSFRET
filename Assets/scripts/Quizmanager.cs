@@ -2,6 +2,8 @@ using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine.SceneManagement;
+
 #if TMPro
 using TMPro;
 #endif
@@ -55,6 +57,7 @@ public class MultiPageQuizManager : MonoBehaviour
 
     private int currentPageIndex = 0;
     private int[] userSelectedAnswers;
+    public string scene5Name = "Scene5";
 
     private List<GameObject> activePageElements = new List<GameObject>();
     private List<Toggle> currentOptionToggles = new List<Toggle>();
@@ -330,6 +333,9 @@ public class MultiPageQuizManager : MonoBehaviour
         }
 
         Debug.Log($"FINAL SCORE: {correctCount} / {questions.Count} Correct!");
+        if (correctCount==questions.Count){
+            SceneManager.LoadScene(scene5Name);}
+
     }
 
     private void ClearCurrentPage()
